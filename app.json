@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Swift",
+    "slug": "swift",
+    "scheme": "swift",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.swift.rides"
+    },
+    "android": {
+      "package": "com.swift.rides",
+      "softwareKeyboardLayoutMode": "resize",
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#121610",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Swift needs the camera to scan your ID and face before you can book.",
+          "microphonePermission": "Swift does not record audio during identity checks.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Swift uses your location to place pickup on the live map."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Swift uses your photos so you can set a passenger profile picture.",
+          "cameraPermission": "Swift uses the camera for your profile picture and identity checks."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}

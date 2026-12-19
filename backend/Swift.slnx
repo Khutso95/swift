@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Swift.System.Tests/Swift.System.Tests.csproj" />
+  <Project Path="Swift.System/Swift.System.csproj" />
+</Solution>
